@@ -1,6 +1,5 @@
-namespace Tumakov;
-
-public interface ICipher
+interface ICipher
 {
-    
+    string encode(string text);
+    string decode(string text);
 }
