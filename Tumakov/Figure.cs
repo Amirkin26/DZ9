@@ -1,4 +1,3 @@
-using System;
 
 abstract class Figure : IFigure
 {

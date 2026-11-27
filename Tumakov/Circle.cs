@@ -1,11 +1,9 @@
-using System;
 
 class Circle : Point
 {
     private double _radius;
 
-    public Circle(int x, int y, double radius, string color, bool isVisible)
-        : base(x, y, color, isVisible)
+    public Circle(int x, int y, double radius, string color, bool isVisible) : base(x, y, color, isVisible)
     {
         _radius = radius;
     }
